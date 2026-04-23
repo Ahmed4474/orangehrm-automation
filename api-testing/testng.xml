@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="OrangeHRM API Test Suite" verbose="2">
+
+    <!-- Auth Tests ً -->
+    <test name="Authentication Tests">
+        <classes>
+            <class name="com.orangehrm.tests.AuthTest"/>
+        </classes>
+    </test>
+
+    <!-- Candidate Tests  -->
+    <test name="Recruitment API Tests">
+        <classes>
+            <class name="com.orangehrm.tests.CandidateApiTest"/>
+        </classes>
+    </test>
+
+</suite>
